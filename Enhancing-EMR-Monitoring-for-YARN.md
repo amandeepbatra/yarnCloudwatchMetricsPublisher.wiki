@@ -4,8 +4,8 @@
 * The best practise when setting up the EMR cluster is to have seperate YARN queues e.g. production, non-produciton etc with fixed allocated capacity for efficient utilization of resources.
 * Hue (Hadoop UI) provides us the web interface which integrates with Hadoop Resource Manager/YARN
 * HUE has following limitations
-1. History: Hadoop Resource Manager (in HUE) only gives us the current metrics but does not stores the history say for the yarn queue usage since yesterday It also does not support Graphs.
-1. Alerting: It also does not support Alerting on these metrics say if queues are > 100% utilised for 1 hour then send a notification
+# History: Hadoop Resource Manager (in HUE) only gives us the current metrics but does not stores the history say for the yarn queue usage since yesterday It also does not support Graphs.
+# Alerting: It also does not support Alerting on these metrics say if queues are > 100% utilised for 1 hour then send a notification
 * Unable to measure the cluster utilisation
 
 # Solution:
